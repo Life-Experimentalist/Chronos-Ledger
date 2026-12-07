@@ -464,3 +464,7 @@ security: upgrade cryptography to 44.0.1
 Copyright 2026 Chronos Ledger Contributors
 
 Licensed under the [Apache License, Version 2.0](LICENSE).
+
+---
+
+Built by [Krishna GSVV](https://vkrishna04.me). Project page: [vkrishna04.me/projects/chronos-ledger](https://vkrishna04.me/projects/chronos-ledger).
