@@ -39,7 +39,7 @@ jobs:
       - name: Stage the landing page
         run: |
           mkdir -p _site
-          cp docs/index.html docs/logo.svg docs/icon.png docs/favicon-32.png              docs/apple-touch-icon.png docs/robots.txt docs/sitemap.xml _site/
+          cp docs/index.html docs/logo.svg docs/icon.png docs/favicon-32.png              docs/apple-touch-icon.png docs/robots.txt docs/sitemap.xml docs/llms.txt _site/
           # The CLI install scripts, served as https://chronos.vkrishna04.me/install.sh
           cp docs/install.sh docs/install.ps1 _site/
           # The production compose file, served as https://chronos.vkrishna04.me/compose.yml

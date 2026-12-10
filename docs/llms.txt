@@ -1,0 +1,10 @@
+# Chronos Ledger
+
+> Chronos Ledger is a self-hosted, offline-first timetable engine for scheduling and attendance.
+
+It replaces paper registers and spreadsheet timetables. The whole stack runs on an organization's intranet, with Docker as its only runtime dependency, and no data leaves the network. When the network drops, reads continue and writes are queued.
+
+## Links
+
+- [Live site](https://chronos.vkrishna04.me/)
+- [GitHub repository](https://github.com/Life-Experimentalist/Chronos-Ledger)
