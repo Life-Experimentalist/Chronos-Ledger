@@ -468,3 +468,7 @@ Licensed under the [Apache License, Version 2.0](LICENSE).
 ---
 
 Built by [Krishna GSVV](https://vkrishna04.me). Project page: [vkrishna04.me/projects/chronos-ledger](https://vkrishna04.me/projects/chronos-ledger).
+
+Website: https://chronos.vkrishna04.me/
+
+More projects: https://vkrishna04.me/projects
